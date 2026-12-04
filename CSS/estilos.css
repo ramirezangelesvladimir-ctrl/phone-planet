@@ -1,0 +1,181 @@
+  * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fffaf0;
+            color: #111;
+        }
+
+        header {
+            background-color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: black;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        .portada {
+            background: linear-gradient(#f8cdbb, #c5e4ec);
+            text-align: center;
+            padding: 80px 15px;
+        }
+
+        .portada h2 {
+            background-color: #f8d5c0;
+            display: inline-block;
+            padding: 12px 20px;
+            border-radius: 25px;
+            font-size: 20px;
+        }
+
+        .principal {
+            text-align: center;
+            padding: 25px 15px;
+            background-color: white;
+        }
+
+        .principal h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .principal p {
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+        .categorias {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 5px;
+            padding: 20px;
+            background-color: white;
+        }
+
+        .categoria {
+            text-align: center;
+        }
+
+        .categoria img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .categoria h3 {
+            font-size: 15px;
+            margin-top: 8px;
+        }
+
+        .contacto {
+            background: linear-gradient(
+                120deg,
+                #ffd0b5,
+                #f8c6aa
+            );
+            margin: 20px;
+            padding: 30px 15px;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .contacto h2 {
+            font-size: 27px;
+            margin-bottom: 12px;
+        }
+
+        .contacto p {
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .whatsapp {
+            display: inline-block;
+            background-color: #18c86b;
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            border-radius: 30px;
+            font-size: 19px;
+            font-weight: bold;
+        }
+
+        .beneficios {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            padding: 25px 10px;
+            background-color: white;
+        }
+
+        .beneficio {
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .beneficio span {
+            display: block;
+            font-size: 35px;
+            margin-bottom: 8px;
+        }
+
+        footer {
+            background-color: #f8c6aa;
+            padding: 20px;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 8px;
+        }
+
+        .final {
+            background-color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 500px) {
+            .categorias {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .categoria img {
+                height: 130px;
+            }
+
+            .principal h1 {
+                font-size: 24px;
+            }
+
+            .beneficios {
+                gap: 10px;
+            }
+
+            .beneficio {
+                font-size: 13px;
+            }
+
+            nav a {
+                margin-left: 8px;
+                font-size: 13px;
+            }
+        }
