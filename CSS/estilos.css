@@ -1,181 +1,284 @@
-  * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+/* ===== Estilos generales ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #fffaf0;
-            color: #111;
-        }
+html {
+    scroll-behavior: smooth;
+}
 
-        header {
-            background-color: white;
-            padding: 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #fffaf0;
+    color: #222222;
+}
 
-        .logo {
-            font-size: 13px;
-            font-weight: bold;
-        }
+h1, h2, h3 {
+    line-height: 1.25;
+}
 
-        nav a {
-            text-decoration: none;
-            color: black;
-            margin-left: 20px;
-            font-weight: bold;
-        }
+h2 {
+    font-size: 1.7rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
 
-        .portada {
-            background: linear-gradient(#f8cdbb, #c5e4ec);
-            text-align: center;
-            padding: 80px 15px;
-        }
+section {
+    padding: 2.5rem 5%;
+}
 
-        .portada h2 {
-            background-color: #f8d5c0;
-            display: inline-block;
-            padding: 12px 20px;
-            border-radius: 25px;
-            font-size: 20px;
-        }
+a {
+    color: #a3411a;
+}
 
-        .principal {
-            text-align: center;
-            padding: 25px 15px;
-            background-color: white;
-        }
+/* ===== Encabezado ===== */
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background-color: #ffffff;
+    border-bottom: 3px solid #f8c6aa;
+}
 
-        .principal h1 {
-            font-size: 30px;
-            margin-bottom: 10px;
-        }
+.logo {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #222222;
+    text-decoration: none;
+}
 
-        .principal p {
-            font-size: 18px;
-            line-height: 1.5;
-        }
+.encabezado nav a {
+    margin-left: 1.2rem;
+    font-weight: bold;
+    color: #222222;
+    text-decoration: none;
+}
 
-        .categorias {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 5px;
-            padding: 20px;
-            background-color: white;
-        }
+.encabezado nav a:hover {
+    text-decoration: underline;
+}
 
-        .categoria {
-            text-align: center;
-        }
+/* ===== Botones ===== */
+.boton {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background-color: #a3411a;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+}
 
-        .categoria img {
-            width: 100%;
-            height: 150px;
-            object-fit: cover;
-            border-radius: 12px;
-        }
+.boton:hover {
+    background-color: #7d3012;
+}
 
-        .categoria h3 {
-            font-size: 15px;
-            margin-top: 8px;
-        }
+.whatsapp {
+    background-color: #0f7a3d;
+}
 
-        .contacto {
-            background: linear-gradient(
-                120deg,
-                #ffd0b5,
-                #f8c6aa
-            );
-            margin: 20px;
-            padding: 30px 15px;
-            border-radius: 20px;
-            text-align: center;
-        }
+.whatsapp:hover {
+    background-color: #0b5c2d;
+}
 
-        .contacto h2 {
-            font-size: 27px;
-            margin-bottom: 12px;
-        }
+/* ===== Portada ===== */
+.portada {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    background: linear-gradient(#f8cdbb, #c5e4ec);
+}
 
-        .contacto p {
-            font-size: 15px;
-            margin-bottom: 20px;
-        }
+.portada-texto {
+    flex: 1;
+}
 
-        .whatsapp {
-            display: inline-block;
-            background-color: #18c86b;
-            color: white;
-            text-decoration: none;
-            padding: 15px 25px;
-            border-radius: 30px;
-            font-size: 19px;
-            font-weight: bold;
-        }
+.portada-texto h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
 
-        .beneficios {
-            display: flex;
-            justify-content: space-around;
-            text-align: center;
-            padding: 25px 10px;
-            background-color: white;
-        }
+.portada-texto p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
 
-        .beneficio {
-            font-size: 16px;
-            font-weight: bold;
-        }
+.portada-imagen {
+    flex: 1;
+    width: 50%;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 16px;
+}
 
-        .beneficio span {
-            display: block;
-            font-size: 35px;
-            margin-bottom: 8px;
-        }
+/* ===== Acerca del negocio ===== */
+.nosotros {
+    background-color: #ffffff;
+    text-align: center;
+}
 
-        footer {
-            background-color: #f8c6aa;
-            padding: 20px;
-            text-align: center;
-        }
+.nosotros > p {
+    max-width: 700px;
+    margin: 0 auto 1.5rem;
+    font-size: 1.05rem;
+}
 
-        footer p {
-            margin: 8px;
-        }
+.beneficios {
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+}
 
-        .final {
-            background-color: white;
-            text-align: center;
-            padding: 12px;
-            font-size: 13px;
-        }
+.beneficio span {
+    display: block;
+    font-size: 2.2rem;
+}
 
-        @media (max-width: 500px) {
-            .categorias {
-                grid-template-columns: repeat(2, 1fr);
-            }
+.beneficio h3 {
+    font-size: 1rem;
+}
 
-            .categoria img {
-                height: 130px;
-            }
+/* ===== Productos ===== */
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.2rem;
+}
 
-            .principal h1 {
-                font-size: 24px;
-            }
+.tarjeta {
+    background-color: #ffffff;
+    padding: 1rem;
+    border-radius: 14px;
+    border: 1px solid #ecd9cc;
+    text-align: center;
+}
 
-            .beneficios {
-                gap: 10px;
-            }
+.tarjeta:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
 
-            .beneficio {
-                font-size: 13px;
-            }
+.tarjeta img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 0.6rem;
+}
 
-            nav a {
-                margin-left: 8px;
-                font-size: 13px;
-            }
-        }
+.tarjeta h3 {
+    margin-bottom: 0.4rem;
+}
+
+.tarjeta p {
+    font-size: 0.95rem;
+}
+
+.precio {
+    margin-top: 0.6rem;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #a3411a;
+}
+
+/* ===== Promociones ===== */
+.promociones {
+    background-color: #f8d5c0;
+    text-align: center;
+}
+
+.etiqueta-promo {
+    display: inline-block;
+    padding: 0.2rem 0.8rem;
+    margin-bottom: 0.8rem;
+    background-color: #a3411a;
+    color: #ffffff;
+    font-size: 0.85rem;
+    border-radius: 20px;
+}
+
+/* ===== Contacto ===== */
+.contacto {
+    text-align: center;
+}
+
+.datos-contacto {
+    list-style: none;
+    max-width: 650px;
+    margin: 0 auto 1.5rem;
+    text-align: left;
+}
+
+.datos-contacto li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #ecd9cc;
+}
+
+.contacto > p {
+    margin-bottom: 1.2rem;
+}
+
+/* ===== Pie de página ===== */
+.pie {
+    padding: 1.5rem 5%;
+    background-color: #f8c6aa;
+    text-align: center;
+}
+
+.pie p {
+    margin-bottom: 0.5rem;
+}
+
+.pie nav a {
+    margin: 0 0.6rem;
+    color: #222222;
+}
+
+/* ===== Pantallas medianas ===== */
+@media (max-width: 900px) {
+    .contenedor-tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ===== Pantallas pequeñas (móvil) ===== */
+@media (max-width: 600px) {
+    .encabezado {
+        flex-direction: column;
+        gap: 0.6rem;
+    }
+
+    .encabezado nav a {
+        display: inline-block;
+        margin: 0.25rem 0.5rem;
+        font-size: 0.9rem;
+    }
+
+    .portada {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .portada-imagen {
+        width: 100%;
+    }
+
+    .portada-texto h1 {
+        font-size: 1.7rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    .beneficios {
+        flex-direction: column;
+    }
+
+    .tarjeta img {
+        height: 130px;
+    }
+}
